@@ -1,0 +1,17 @@
+# core
+streamlit
+transformers>=4.30.0
+datasets
+torch
+accelerate
+sentencepiece
+scikit-learn
+pandas
+pyyaml
+tqdm
+
+# optional (for faster embedding, etc.)
+sentence-transformers
+
+# recommended for production testing
+requests

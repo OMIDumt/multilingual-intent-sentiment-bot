@@ -1,0 +1,19 @@
+﻿text,label,lang
+"Hi, how are you?",greeting,en
+Hello!,greeting,en
+"Hola, ¿cómo puedo cambiar mi contraseña?",greeting,es
+"Bonjour, j'ai une question",greeting,fr
+أهلا، كيف أستطيع تغيير كلمة المرور؟,greeting,ar
+My order hasn't arrived,order_status,en
+Where is my package?,order_status,en
+¿Dónde está mi pedido?,order_status,es
+Mon colis n'est pas arrivé,order_status,fr
+طلبت ولم يصل طلبي بعد,order_status,ar
+"I want a refund, please",refund,en
+Necesito un reembolso,refund,es
+Je veux un remboursement,refund,fr
+أريد استرداد أموالي,refund,ar
+This product is broken and it's ridiculous,complaint,en
+"El producto está roto, es inaceptable",complaint,es
+Le produit est cassé et je suis énervé,complaint,fr
+المنتج تالف وأنا غاضب جداً,complaint,ar

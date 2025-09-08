@@ -1,0 +1,18 @@
+model:
+  intent: "models/intent_model"   # where to save/load intent model
+  intent_pretrained: "xlm-roberta-base"
+  num_labels: 4
+  labels: ["order_status", "refund", "greeting", "complaint"]
+
+training:
+  epochs: 3
+  batch_size: 8
+  lr: 2e-5
+  max_length: 128
+
+inference:
+  sentiment_threshold: 0.80
+  device: "cuda"    # change to "cpu" if no GPU
+
+data:
+  train_csv: "dataset/intents_multilingual.csv"
